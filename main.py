@@ -39,7 +39,7 @@ def rho(n):
         return 2
     c = 1
     while True:
-        y, r, g, m = 2, 1, 1, 128
+        y, r, g, m = 2, 1, 1, 256
         while g == 1:
             x = y
             for _ in range(r):
